@@ -1,0 +1,17 @@
+# 系統檔
+desktop.ini
+*.tmp
+~$*
+
+# 敏感資料
+.env
+*.key
+credentials.*
+
+# AI 設定檔
+.claude/
+.gemini/
+
+# Node.js
+node_modules/
+package-lock.json
